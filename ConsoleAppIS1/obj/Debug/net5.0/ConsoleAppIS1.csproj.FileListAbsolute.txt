@@ -1,0 +1,16 @@
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ConsoleAppIS1.exe
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ConsoleAppIS1.deps.json
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ConsoleAppIS1.runtimeconfig.json
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ConsoleAppIS1.runtimeconfig.dev.json
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ConsoleAppIS1.dll
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ref\ConsoleAppIS1.dll
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\bin\Debug\net5.0\ConsoleAppIS1.pdb
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.csproj.AssemblyReference.cache
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.AssemblyInfoInputs.cache
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.AssemblyInfo.cs
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.csproj.CoreCompileInputs.cache
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.dll
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ref\ConsoleAppIS1.dll
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.pdb
+C:\Users\ilush\source\repos\ConsoleAppIS1\ConsoleAppIS1\obj\Debug\net5.0\ConsoleAppIS1.genruntimeconfig.cache
